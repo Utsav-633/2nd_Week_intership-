@@ -55,3 +55,20 @@ JavaScript only knows about the variable, not the function inside it, until it r
 
 Key Characteristic: They are not hoisted. You cannot call a function expression before you define it. 
 JavaScript only knows about the variable, not the function inside it, until it reaches that exact line of code.
+
+
+
+
+Synchronous vs. Asynchronous Execution: Understanding single-threaded JavaScript and non-blocking background tasks.
+
+Callbacks: Passing functions as arguments to manage delayed execution.
+
+Promises: Managing asynchronous states (Pending, Resolved, Rejected) and avoiding "Callback Hell" using .then() and .catch().
+
+Async/Await: Writing clean, sequential-looking asynchronous code and utilizing try/catch blocks for robust error interception.
+
+The Fetch API: Communicating with external web servers and handling HTTP response statuses.
+
+Concurrent API Requests: Using Promise.all() to trigger multiple asynchronous network calls simultaneously for maximum performance.
+
+Dynamic DOM Manipulation: Injecting API data directly into HTML, managing application state globally (cart arrays, active filters), and attaching event listeners to user inputs.
